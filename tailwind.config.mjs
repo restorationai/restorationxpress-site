@@ -41,9 +41,12 @@ export default {
           950: "#450a0a",
         },
         accent: {
-          // btn-accent renders WHITE text on this color — pick an accent that
-          // keeps >= 4.5:1 contrast with white (WCAG AA). e.g. #dc2626 or #c2410c.
+          // Same pair rule as cta (build_site.resolve_tokens): btn-accent renders
+          // text-accent-fg on this fill. White on the light brand green read
+          // 2.32:1 (rendered_check 11-29), so the brand hex stays the fill and
+          // the label moves to the dark surface (7.6:1).
           DEFAULT: "#93b652",
+          fg: "#111827",
         },
         muted: {
           DEFAULT: "#4b5563",
