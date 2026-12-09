@@ -2,7 +2,7 @@
 archetype: "about"
 title: "About RestorationXpress  | Davie Restoration Company"
 h1: "About RestorationXpress "
-meta_description: "RestorationXpress has served Davie since. Meet our restoration team. Locally owned."
+meta_description: "RestorationXpress serves Davie. Meet our restoration team. Locally owned."
 primary_keyword: "restorationxpress  davie"
 secondary_keywords: ["local restoration company", "restoration industry standards", "licensed restoration contractor"]
 search_intent: "navigational_trust"
