@@ -1,4 +1,7 @@
 {
+  "basement-flooding-cleanup": [
+    "Flooded Basement Cleanup"
+  ],
   "emergency-water-removal": [
     "Emergency Water Cleanup",
     "Flood Water Removal",
@@ -13,7 +16,8 @@
     "Fire and Smoke Damage Cleanup",
     "Fire Cleanup",
     "Fire Damage Cleanup",
-    "Fire Damage Cleanup Repair"
+    "Fire Damage Cleanup Repair",
+    "Kitchen Fire Cleanup"
   ],
   "flood-damage-restoration": [
     "Basement Flood Cleanup",
