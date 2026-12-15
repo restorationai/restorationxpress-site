@@ -72,3 +72,6 @@
 /our-services/fire-damage/ /services/fire-damage-restoration/ 301
 /waterflood-restoration-services-lp /services/water-damage-restoration/ 301
 /waterflood-restoration-services-lp/ /services/water-damage-restoration/ 301
+# client request 2026-12-15 (Roy): RestorationXpress does not offer leak detection; page removed
+/services/water-leak-detection /services/water-damage-restoration/ 301
+/services/water-leak-detection/ /services/water-damage-restoration/ 301
