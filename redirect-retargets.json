@@ -23,21 +23,9 @@
   "why": "dead-target heal (backfill)",
   "at": "2026-10-03"
  },
- "/service-areas/fort-lauderdale-fl/water-cleanup": {
-  "planned": "/service-areas/fort-lauderdale-fl/emergency-water-removal/",
-  "now": "/service-areas/fort-lauderdale-fl/water-damage-restoration/",
-  "why": "dead-target heal (backfill)",
-  "at": "2026-10-03"
- },
  "/service-areas/hallandale-beach-fl/water-cleanup": {
   "planned": "/service-areas/hallandale-beach-fl/emergency-water-removal/",
   "now": "/service-areas/hallandale-beach-fl/water-damage-restoration/",
-  "why": "dead-target heal (backfill)",
-  "at": "2026-10-03"
- },
- "/service-areas/hollywood-fl/water-cleanup": {
-  "planned": "/service-areas/hollywood-fl/emergency-water-removal/",
-  "now": "/service-areas/hollywood-fl/water-damage-restoration/",
   "why": "dead-target heal (backfill)",
   "at": "2026-10-03"
  },
@@ -53,12 +41,6 @@
   "why": "dead-target heal (backfill)",
   "at": "2026-10-03"
  },
- "/service-areas/miami-gardens-fl/water-cleanup": {
-  "planned": "/service-areas/miami-gardens-fl/emergency-water-removal/",
-  "now": "/service-areas/miami-gardens-fl/water-damage-restoration/",
-  "why": "dead-target heal (backfill)",
-  "at": "2026-10-03"
- },
  "/service-areas/miramar-fl/water-cleanup": {
   "planned": "/service-areas/miramar-fl/emergency-water-removal/",
   "now": "/service-areas/miramar-fl/water-damage-restoration/",
@@ -68,12 +50,6 @@
  "/service-areas/oakland-park-fl/water-cleanup": {
   "planned": "/service-areas/oakland-park-fl/emergency-water-removal/",
   "now": "/service-areas/oakland-park-fl/water-damage-restoration/",
-  "why": "dead-target heal (backfill)",
-  "at": "2026-10-03"
- },
- "/service-areas/pembroke-pines-fl/water-cleanup": {
-  "planned": "/service-areas/pembroke-pines-fl/emergency-water-removal/",
-  "now": "/service-areas/pembroke-pines-fl/water-damage-restoration/",
   "why": "dead-target heal (backfill)",
   "at": "2026-10-03"
  },
