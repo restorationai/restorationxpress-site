@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "5fffc5cb2ed8dab6bacef19a88eec7d1aa97701fb46302bfcd2c1c2a9f146796",
+  "subject": "two RestorationXpress branded vans",
+  "box": [
+    0.03,
+    0.3583,
+    0.97,
+    0.7988
+  ],
+  "fits": true,
+  "whole": true,
+  "aspect": 1.35,
+  "rect": [
+    483,
+    122,
+    1354,
+    767
+  ],
+  "keep_top": 0.8
+}
