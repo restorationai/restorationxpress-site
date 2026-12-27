@@ -2,6 +2,9 @@
   "basement-flooding-cleanup": [
     "Flooded Basement Cleanup"
   ],
+  "burst-pipe-repair": [
+    "Burst Pipe Cleanup"
+  ],
   "emergency-water-removal": [
     "Emergency Water Cleanup",
     "Flood Water Removal",
@@ -86,6 +89,7 @@
     "Hardwood Floor Water Damage",
     "Laminate Floor Water Damage",
     "Roof Leak Water Damage",
+    "Structural Drying",
     "Water Damage Assessment",
     "Water Damage Cleanup",
     "Water Damage Cleanup Repair",
