@@ -1,5 +1,6 @@
 {
   "basement-flooding-cleanup": [
+    "Basement Dehumidification",
     "Flooded Basement Cleanup"
   ],
   "burst-pipe-repair": [
@@ -41,6 +42,7 @@
     "Crawl Space Mold Removal",
     "Emergency Mold Removal",
     "Hepa Filtration",
+    "HEPA Vacuuming",
     "Mold Assessment",
     "Mold Damage Restoration",
     "Mold Detection",
@@ -56,12 +58,15 @@
     "Sewage Backup Cleanup"
   ],
   "smoke-damage-restoration": [
+    "Cigarette Smoke Odor Removal",
     "Odor Control",
     "Odor Removal",
+    "Pet Odor Removal",
     "Smoke and Soot",
     "Smoke Damage",
     "Smoke Odor Removal",
     "Soot Clean",
+    "Soot Cleaning",
     "Soot Damage Cleanup",
     "Soot Removal"
   ],
@@ -70,6 +75,7 @@
     "Disaster Cleanup",
     "Emergency Board Up",
     "Emergency Roof Tarp",
+    "Emergency Roof Tarping",
     "Emergency Storm Damage Repair",
     "Emergency Tarping",
     "Hurricane Damage Restoration",
@@ -77,7 +83,8 @@
     "Storm Disaster",
     "Storm Disaster Cleanup",
     "Wind Damage Repair",
-    "Wind Damage Restoration"
+    "Wind Damage Restoration",
+    "Window Board Up"
   ],
   "water-damage-restoration": [
     "Burst Pipe Water Damage",
